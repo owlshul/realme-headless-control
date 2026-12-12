@@ -1,0 +1,19 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local binaries & logs
+bin/
+*.exe
+*.log
+*.png
+*.jpg
